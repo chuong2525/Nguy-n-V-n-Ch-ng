@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dự án Thiết kế Banner &amp; Key Visual — Nguyễn Văn Chương</title>
+  <meta name="description" content="Thư mục dự án Thiết kế Banner & Key Visual sàn TMĐT của Nguyễn Văn Chương." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("NVC_USER_THEME");
+        if (t === "warm-light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+        else document.documentElement.setAttribute("data-theme", "warm-light");
+      } catch (e) {}
+    })();
+  </script>
+  <style>
+    :root {
+      --bg: #0b0c0e;
+      --surface: #131519;
+      --surface-hover: #181b20;
+      --border: #23262d;
+      --border-hover: rgba(56, 189, 248, 0.45);
+      --text: #f3f4f6;
+      --text-muted: #9ca3af;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.12);
+      --accent-ink: #07131a;
+      --accent-border: rgba(56, 189, 248, 0.28);
+      --header-bg: rgba(11, 12, 14, 0.82);
+      --hero-glow: rgba(56, 189, 248, 0.08);
+      --overlay-cat: #38bdf8;
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 20px;
+      --radius-pill: 999px;
+      --container: 1200px;
+      --ease: 0.24s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    html[data-theme="warm-light"] {
+      --bg: #f6f4ef;
+      --surface: #ffffff;
+      --surface-hover: #efece4;
+      --border: #e2dfd5;
+      --border-hover: rgba(194, 65, 12, 0.45);
+      --text: #161618;
+      --text-muted: #52525b;
+      --accent: #9a3412;
+      --accent-soft: rgba(154, 52, 18, 0.10);
+      --accent-border: rgba(194, 65, 12, 0.25);
+      --accent-ink: #ffffff;
+      --header-bg: rgba(246, 244, 239, 0.86);
+      --hero-glow: rgba(154, 52, 18, 0.06);
+      --overlay-cat: #fed7aa;
+    }
+    .theme-toggle { display: inline-flex; align-items: center; gap: 6px; padding: 8px 13px; border-radius: var(--radius-pill); background: var(--surface); border: 1px solid var(--border); color: var(--text); font-size: 0.81rem; font-weight: 600; white-space: nowrap; transition: border-color var(--ease), color var(--ease); }
+    .theme-toggle:hover { border-color: var(--accent); color: var(--accent); }
+    .header-right { display: flex; align-items: center; gap: 10px; }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: "Be Vietnam Pro", -apple-system, BlinkMacSystemFont, sans-serif; -webkit-font-smoothing: antialiased; }
+    body { min-height: 100vh; background: radial-gradient(ellipse 75% 35% at 50% -10%, var(--hero-glow), transparent 60%), var(--bg); color: var(--text); line-height: 1.65; overflow-x: hidden; }
+    img, video { display: block; max-width: 100%; }
+    a { color: inherit; text-decoration: none; }
+    button { font: inherit; color: inherit; background: none; border: none; cursor: pointer; }
+    [hidden] { display: none !important; }
+    .container { width: 100%; max-width: var(--container); margin-inline: auto; padding-inline: 24px; }
+
+    .site-header {
+      position: sticky; top: 0; z-index: 40;
+      background: var(--header-bg);
+      backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 20px; }
+    .logo { display: inline-flex; align-items: center; gap: 10px; font-size: 0.98rem; font-weight: 700; letter-spacing: -0.02em; white-space: nowrap; }
+    .logo-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); flex-shrink: 0; }
+    .nav-links { display: flex; align-items: center; gap: 24px; }
+    .nav-links a { font-size: 0.88rem; font-weight: 500; color: var(--text-muted); transition: color var(--ease); white-space: nowrap; }
+    .nav-links a:hover, .nav-links a.is-current { color: var(--accent); }
+    .menu-toggle { display: none; width: 40px; height: 40px; border-radius: var(--radius-sm); border: 1px solid var(--border); align-items: center; justify-content: center; }
+    .mobile-drawer { display: none; border-top: 1px solid var(--border); background: var(--surface); padding: 16px 24px 22px; }
+    .mobile-drawer.is-open { display: block; }
+    .mobile-drawer nav { display: flex; flex-direction: column; gap: 12px; }
+    .mobile-drawer a { font-size: 0.95rem; color: var(--text-muted); padding: 4px 0; }
+    .mobile-drawer a.is-current { color: var(--accent); font-weight: 600; }
+
+    .folder-hero { padding: 56px 0 40px; border-bottom: 1px solid var(--border); }
+    .breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--text-muted); margin-bottom: 20px; }
+    .breadcrumb a:hover { color: var(--accent); }
+    .folder-head { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 24px; }
+    .folder-kicker { display: inline-block; font-size: 0.76rem; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    .folder-title { font-size: clamp(1.9rem, 3.6vw, 2.8rem); font-weight: 700; letter-spacing: -0.025em; line-height: 1.15; margin-bottom: 12px; }
+    .folder-desc { max-width: 62ch; color: var(--text-muted); font-size: 0.96rem; }
+    .folder-stats { display: flex; flex-wrap: wrap; gap: 12px; }
+    .stat-pill { padding: 8px 16px; border-radius: var(--radius-pill); background: var(--surface); border: 1px solid var(--border); font-size: 0.82rem; color: var(--text-muted); }
+    .stat-pill strong { color: var(--text); }
+
+    .projects-section { padding: 56px 0 88px; }
+    .projects-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+    .project-card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-md);
+      overflow: hidden; display: flex; flex-direction: column; cursor: pointer;
+      transition: transform var(--ease), border-color var(--ease);
+    }
+    .project-card:hover { transform: translateY(-3px); border-color: var(--border-hover); }
+    .project-thumb { position: relative; aspect-ratio: 4 / 3; overflow: hidden; background: #0b0c0e; }
+    .project-thumb img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1); }
+    .project-card:hover .project-thumb img { transform: scale(1.03); }
+    .top-badges { position: absolute; top: 12px; left: 12px; z-index: 2; display: flex; gap: 6px; flex-wrap: wrap; }
+    .format-tag {
+      padding: 4px 10px; border-radius: var(--radius-pill);
+      background: rgba(11, 12, 14, 0.82); border: 1px solid rgba(255, 255, 255, 0.14);
+      font-size: 0.72rem; font-weight: 600; color: #f9fafb; backdrop-filter: blur(6px);
+    }
+    .project-body { padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .project-meta { display: flex; justify-content: space-between; align-items: center; gap: 10px; font-size: 0.78rem; color: var(--accent); font-weight: 600; }
+    .project-client { color: var(--text-muted); font-weight: 500; }
+    .project-title { font-size: 1.12rem; font-weight: 600; color: var(--text); }
+    .project-desc { font-size: 0.88rem; color: var(--text-muted); line-height: 1.6; }
+
+    .img-placeholder {
+      width: 100%; height: 100%; display: flex; flex-direction: column; align-items: center; justify-content: center;
+      padding: 20px; text-align: center; gap: 8px;
+      background: radial-gradient(circle at 30% 20%, var(--accent-soft), transparent 60%), var(--surface-hover);
+    }
+    .img-placeholder svg { color: var(--accent); opacity: 0.75; }
+    .img-placeholder .ph-file { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.74rem; color: var(--accent); background: var(--accent-soft); border: 1px solid var(--accent-border); padding: 3px 9px; border-radius: 6px; word-break: break-all; }
+    .img-placeholder .ph-hint { font-size: 0.76rem; color: var(--text-muted); }
+
+    .site-footer { border-top: 1px solid var(--border); padding-block: 26px; font-size: 0.84rem; color: var(--text-muted); }
+    .footer-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+    .footer-inner a:hover { color: var(--accent); }
+
+    .lightbox {
+      position: fixed; inset: 0; z-index: 100; background: rgba(8, 9, 11, 0.92);
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      display: flex; align-items: center; justify-content: center; padding: 20px;
+    }
+    .lightbox-panel {
+      position: relative; width: 100%; max-width: 1020px; background: var(--surface);
+      border: 1px solid var(--border); border-radius: var(--radius-lg);
+      overflow: hidden; display: grid; grid-template-columns: 1.32fr 0.68fr; max-height: 90vh;
+    }
+    .lightbox-left { background: #07080a; display: flex; flex-direction: column; position: relative; min-height: 320px; max-height: 90vh; }
+    .lightbox-stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 16px; overflow: hidden; position: relative; }
+    .lightbox-stage > img { max-width: 100%; max-height: 76vh; object-fit: contain; border-radius: var(--radius-sm); }
+
+    .lb-nav { position: absolute; top: 50%; transform: translateY(-50%); z-index: 6; width: 38px; height: 38px; border-radius: 50%; background: rgba(19, 21, 25, 0.88); border: 1px solid rgba(255, 255, 255, 0.18); color: #f9fafb; display: grid; place-items: center; }
+    .lb-nav:hover { border-color: var(--accent); color: var(--accent); }
+    .lb-prev { left: 12px; }
+    .lb-next { right: 12px; }
+    .lb-thumbs { display: flex; gap: 8px; padding: 10px 16px; border-top: 1px solid var(--border); background: #0b0c0e; overflow-x: auto; }
+    .lb-thumbs:empty { display: none; }
+    .lb-thumb { width: 52px; height: 40px; border-radius: 6px; overflow: hidden; border: 2px solid transparent; opacity: 0.55; flex-shrink: 0; }
+    .lb-thumb.is-active { border-color: var(--accent); opacity: 1; }
+    .lb-thumb img { width: 100%; height: 100%; object-fit: cover; }
+
+    .lightbox-details { padding: 28px; border-left: 1px solid var(--border); display: flex; flex-direction: column; gap: 12px; overflow-y: auto; }
+    .lightbox-close {
+      position: absolute; top: 14px; right: 14px; z-index: 10; width: 38px; height: 38px; border-radius: 50%;
+      background: var(--bg); border: 1px solid var(--border); color: var(--text); display: grid; place-items: center;
+    }
+    .lightbox-close:hover { border-color: var(--accent); color: var(--accent); }
+    .lightbox-spec { margin-top: auto; padding-top: 16px; border-top: 1px solid var(--border); font-size: 0.8rem; color: var(--text-muted); display: flex; justify-content: space-between; gap: 8px; }
+
+    @media (max-width: 960px) {
+      .projects-grid, .lightbox-panel { grid-template-columns: 1fr; }
+      .lightbox-panel { overflow-y: auto; }
+      .lightbox-left { max-height: none; }
+      .lightbox-details { border-left: none; border-top: 1px solid var(--border); }
+    }
+    @media (max-width: 768px) {
+      .nav-links { display: none; }
+      .menu-toggle { display: inline-flex; }
+    }
+  </style>
+</head>
+<body data-folder-slug="thiet-ke">
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="../../index.html" class="logo">
+        <span class="logo-dot" aria-hidden="true"></span>
+        <span id="logoText">CHƯƠNG NGUYỄN</span>
+      </a>
+      <nav class="nav-links" aria-label="Thư mục dự án">
+        <a href="../../index.html">Trang chủ</a>
+        <a href="../nhiep-anh/index.html">Nhiếp ảnh</a>
+        <a href="../retouch/index.html">Retouch</a>
+        <a href="../video-live/index.html">Video &amp; Live</a>
+        <a href="../thiet-ke/index.html" class="is-current">Thiết kế</a>
+      </nav>
+      <div class="header-right">
+        <button type="button" class="theme-toggle" id="themeToggleBtn" title="Chuyển đổi giao diện Sáng ấm / Tối">
+          <span id="themeToggleIcon">🌙</span>
+          <span id="themeToggleText">Giao diện Tối</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Mở menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="4" y1="7" x2="20" y2="7"></line><line x1="4" y1="12" x2="20" y2="12"></line><line x1="4" y1="17" x2="20" y2="17"></line>
+        </svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <nav>
+        <a href="../../index.html">Trang chủ</a>
+        <a href="../nhiep-anh/index.html">Nhiếp ảnh</a>
+        <a href="../retouch/index.html">Retouch</a>
+        <a href="../video-live/index.html">Video &amp; Live</a>
+        <a href="../thiet-ke/index.html" class="is-current">Thiết kế</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="folder-hero">
+      <div class="container">
+        <div class="breadcrumb">
+          <a href="../../index.html">Trang chủ</a>
+          <span>/</span>
+          <a href="../../index.html#gallery">Thư mục dự án</a>
+          <span>/</span>
+          <span style="color: var(--text);" id="bcName">Thiết kế</span>
+        </div>
+        <div class="folder-head">
+          <div>
+            <span class="folder-kicker" id="folderKicker">projects / thiet-ke</span>
+            <h1 class="folder-title" id="folderTitle">Thiết kế Banner &amp; Key Visual</h1>
+            <p class="folder-desc" id="folderDesc"></p>
+          </div>
+          <div class="folder-stats">
+            <span class="stat-pill"><strong id="folderCount">0</strong> dự án tiêu biểu</span>
+            <span class="stat-pill" id="folderSpecPill">Chuẩn <strong>2000×2000</strong> &amp; Banner TMĐT</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="projects-section">
+      <div class="container">
+        <div class="projects-grid" id="projectsGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>© 2026 <span id="footerName">Nguyễn Văn Chương</span> — Photographer &amp; Visual Content Creator.</span>
+      <div style="display:flex; gap:18px;">
+        <a href="../../admin.html">⚙ Quản trị &amp; Thay ảnh</a>
+        <a href="../../index.html">← Về Trang chủ</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" hidden>
+    <div class="lightbox-panel">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line>
+        </svg>
+      </button>
+      <div class="lightbox-left">
+        <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Trước">‹</button>
+        <div class="lightbox-stage" id="lightboxStage"></div>
+        <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Sau">›</button>
+        <div class="lb-thumbs" id="lbThumbs"></div>
+      </div>
+      <div class="lightbox-details">
+        <span class="folder-kicker" id="lightboxCat" style="margin-bottom:0;">Thiết kế</span>
+        <h3 id="lightboxTitle" style="font-size:1.25rem; line-height:1.35;"></h3>
+        <div id="lightboxClient" style="font-size:0.82rem; color:var(--text-muted);"></div>
+        <p id="lightboxDesc" style="font-size:0.9rem;color:var(--text-muted);line-height:1.68;"></p>
+        <div class="lightbox-spec">
+          <span id="lightboxSpec"></span>
+          <span id="lightboxCounter"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="../../portfolio-data.js"></script>
+  <script>
+    (function () {
+      const SLUG = document.body.dataset.folderSlug;
+      let DATA = window.PORTFOLIO_DATA || {};
+      if (new URLSearchParams(window.location.search).get("preview") === "1") {
+        try {
+          const draft = localStorage.getItem("NVC_PORTFOLIO_DRAFT");
+          if (draft) DATA = JSON.parse(draft);
+        } catch {}
+      }
+
+      const profile = DATA.profile || {};
+
+      function applyTheme(name, persist) {
+        const t = name === "dark" ? "dark" : "warm-light";
+        document.documentElement.setAttribute("data-theme", t);
+        if (persist) { try { localStorage.setItem("NVC_USER_THEME", t); } catch {} }
+        document.getElementById("themeToggleIcon").textContent = t === "warm-light" ? "🌙" : "☀️";
+        document.getElementById("themeToggleText").textContent = t === "warm-light" ? "Giao diện Tối" : "Sáng ấm";
+      }
+      const savedTheme = (() => { try { return localStorage.getItem("NVC_USER_THEME"); } catch { return null; } })();
+      applyTheme(savedTheme || profile.defaultTheme || "warm-light", false);
+      document.getElementById("themeToggleBtn").addEventListener("click", () => {
+        const cur = document.documentElement.getAttribute("data-theme");
+        applyTheme(cur === "warm-light" ? "dark" : "warm-light", true);
+      });
+      const folderCfg = (DATA.folders && DATA.folders[SLUG]) || {};
+      const items = (DATA.projects || []).filter(p => p.category === SLUG);
+
+      function esc(s) {
+        return String(s ?? "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+      }
+
+      function resolvePath(p) {
+        if (!p) return "";
+        if (/^(https?:|data:|\/|\.\.)/i.test(p)) return p;
+        return "../../" + p;
+      }
+
+      function attachFallback(imgEl, rawPath, fallbackRemote, hint) {
+        let triedRemote = false;
+        imgEl.onerror = () => {
+          if (!triedRemote && fallbackRemote && !String(rawPath).startsWith("data:")) {
+            triedRemote = true;
+            imgEl.src = fallbackRemote;
+            return;
+          }
+          const ph = document.createElement("div");
+          ph.className = "img-placeholder";
+          ph.innerHTML = `
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+            <span class="ph-file">${esc(String(rawPath || "").split("?")[0] || "Chưa có ảnh")}</span>
+            <span class="ph-hint">${esc(hint || "Vào Quản trị để kéo thả ảnh thật")}</span>
+          `;
+          imgEl.replaceWith(ph);
+        };
+      }
+
+      if (profile.logoText) document.getElementById("logoText").textContent = profile.logoText;
+      if (profile.fullName) document.getElementById("footerName").textContent = profile.fullName;
+      if (folderCfg.navLabel) document.getElementById("bcName").textContent = folderCfg.navLabel;
+      if (folderCfg.kicker) document.getElementById("folderKicker").textContent = folderCfg.kicker;
+      if (folderCfg.title) {
+        document.getElementById("folderTitle").textContent = folderCfg.title;
+        document.title = `${folderCfg.title} — ${profile.fullName || "Nguyễn Văn Chương"}`;
+      }
+      document.getElementById("folderDesc").textContent = folderCfg.desc || "";
+      document.getElementById("folderCount").textContent = String(items.length);
+      if (folderCfg.specPillHtml) document.getElementById("folderSpecPill").innerHTML = folderCfg.specPillHtml;
+
+      const grid = document.getElementById("projectsGrid");
+      const catLabel = folderCfg.navLabel || SLUG;
+
+      items.forEach((item, idx) => {
+        const card = document.createElement("article");
+        card.className = "project-card";
+        card.tabIndex = 0;
+        const albumCount = 1 + (Array.isArray(item.gallery) ? item.gallery.filter(Boolean).length : 0);
+
+        const thumb = document.createElement("div");
+        thumb.className = "project-thumb";
+        thumb.innerHTML = `<div class="top-badges">
+          <span class="format-tag">2000×2000</span>
+          ${albumCount > 1 ? `<span class="format-tag">❐ ${albumCount} ảnh</span>` : ""}
+        </div>`;
+        const img = document.createElement("img");
+        img.src = resolvePath(item.image);
+        img.alt = item.title;
+        img.loading = "lazy";
+        attachFallback(img, item.image, item.fallbackImage, "Banner TMĐT · 2000×2000");
+        thumb.appendChild(img);
+
+        const body = document.createElement("div");
+        body.className = "project-body";
+        body.innerHTML = `
+          <div class="project-meta"><span>${esc(catLabel)}</span><span class="project-client">${esc(item.client || "")}</span></div>
+          <h2 class="project-title">${esc(item.title)}</h2>
+          <p class="project-desc">${esc(item.description || "")}</p>
+        `;
+
+        card.appendChild(thumb);
+        card.appendChild(body);
+
+        const open = () => openLb(idx);
+        card.addEventListener("click", open);
+        card.addEventListener("keydown", e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); open(); } });
+        grid.appendChild(card);
+      });
+
+      const lightbox = document.getElementById("lightbox");
+      const stage = document.getElementById("lightboxStage");
+      const lbThumbs = document.getElementById("lbThumbs");
+      let curIdx = 0;
+      let curSlide = 0;
+
+      function renderSlide(item) {
+        stage.innerHTML = "";
+        const slides = [item.image, ...(Array.isArray(item.gallery) ? item.gallery.filter(Boolean) : [])];
+        const raw = slides[curSlide] || item.image;
+        const im = document.createElement("img");
+        im.src = resolvePath(raw);
+        im.alt = item.title;
+        attachFallback(im, raw, curSlide === 0 ? item.fallbackImage : "", "2000×2000");
+        stage.appendChild(im);
+
+        if (slides.length > 1) {
+          lbThumbs.innerHTML = slides.map((s, i) => `
+            <button type="button" class="lb-thumb ${i === curSlide ? "is-active" : ""}" data-i="${i}">
+              <img src="${esc(resolvePath(s))}" alt="" />
+            </button>
+          `).join("");
+          lbThumbs.querySelectorAll(".lb-thumb").forEach(b => {
+            b.addEventListener("click", () => { curSlide = Number(b.dataset.i); renderSlide(item); });
+          });
+        } else {
+          lbThumbs.innerHTML = "";
+        }
+      }
+
+      function updateLb() {
+        const item = items[curIdx];
+        if (!item) return;
+        curSlide = 0;
+        renderSlide(item);
+        document.getElementById("lightboxCat").textContent = catLabel;
+        document.getElementById("lightboxTitle").textContent = item.title;
+        document.getElementById("lightboxClient").textContent = [item.client, item.year].filter(Boolean).join(" · ");
+        document.getElementById("lightboxDesc").textContent = item.description || "";
+        document.getElementById("lightboxSpec").textContent = item.spec || "";
+        document.getElementById("lightboxCounter").textContent = `${curIdx + 1} / ${items.length}`;
+      }
+
+      function openLb(i) {
+        curIdx = i;
+        updateLb();
+        lightbox.hidden = false;
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeLb() {
+        lightbox.hidden = true;
+        stage.innerHTML = "";
+        document.body.style.overflow = "";
+      }
+
+      document.getElementById("lightboxClose").addEventListener("click", closeLb);
+      document.getElementById("lbPrev").addEventListener("click", () => { curIdx = (curIdx - 1 + items.length) % items.length; updateLb(); });
+      document.getElementById("lbNext").addEventListener("click", () => { curIdx = (curIdx + 1) % items.length; updateLb(); });
+      lightbox.addEventListener("click", e => { if (e.target === lightbox) closeLb(); });
+      document.addEventListener("keydown", e => {
+        if (lightbox.hidden) return;
+        if (e.key === "Escape") closeLb();
+        if (e.key === "ArrowLeft") document.getElementById("lbPrev").click();
+        if (e.key === "ArrowRight") document.getElementById("lbNext").click();
+      });
+
+      const toggle = document.getElementById("menuToggle");
+      const drawer = document.getElementById("mobileDrawer");
+      toggle.addEventListener("click", () => {
+        const o = drawer.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(o));
+      });
+    })();
+  </script>
+</body>
+</html>

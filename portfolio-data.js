@@ -1,0 +1,569 @@
+// ============================================================================
+// DỮ LIỆU PORTFOLIO — NGUYỄN VĂN CHƯƠNG (Xuất tự động từ Giao diện Quản trị)
+// Cập nhật: 2026-12-24T02:51:02.437Z
+// ============================================================================
+
+window.PORTFOLIO_DATA = {
+  "updatedAt": "2026-12-24T02:51:02.437Z",
+  "profile": {
+    "defaultTheme": "warm-light",
+    "logoText": "CHƯƠNG NGUYỄN",
+    "fullName": "Nguyễn Văn Chương",
+    "role": "Photographer & Visual Content Creator",
+    "introPlain": "Hơn 6 năm kinh nghiệm (2020–2026) tại Lata Việt Nam cùng các dự án freelance. Chuyên chụp ảnh sản phẩm thời trang & túi xách da, retouch chuyên sâu, quay dựng video ngắn 9:16, thiết kế banner và setup hệ thống livestream OBS Studio.",
+    "heroImage": "images/lookbook_aodai_2.jpg",
+    "location": "Việt Nam • Full-time / Freelance",
+    "email": "a.chuong.94@gmail.com",
+    "phone": "0387774130",
+    "phoneDisplay": "0387 774 130",
+    "zalo": "https://zalo.me/0387774130",
+    "facebook": "",
+    "instagram": "",
+    "tiktok": "",
+    "behance": "",
+    "cvPdfUrl": ""
+  },
+  "bentoStats": [
+    {
+      "label": "Kinh nghiệm",
+      "valueMain": "6",
+      "valueAccent": "+",
+      "valueSuffix": " Năm",
+      "sub": "Lata Việt Nam (2020–2026) & Freelance"
+    },
+    {
+      "label": "Sản xuất hình ảnh",
+      "valueMain": "5000",
+      "valueAccent": "+",
+      "valueSuffix": "",
+      "sub": "Bộ ảnh E-com, Lookbook, Beauty, F&B"
+    },
+    {
+      "label": "Chuẩn bàn giao",
+      "valueMain": "2000",
+      "valueAccent": "px",
+      "valueSuffix": "",
+      "sub": "Ảnh vuông 2000×2000 & Video 9:16"
+    },
+    {
+      "label": "Livestream Setup",
+      "valueMain": "OBS",
+      "valueAccent": "",
+      "valueSuffix": "",
+      "sub": "Ánh sáng, âm thanh & đa góc máy"
+    }
+  ],
+  "folders": {
+    "nhiep-anh": {
+      "navLabel": "Nhiếp ảnh",
+      "kicker": "projects / nhiep-anh",
+      "title": "Nhiếp ảnh Sản phẩm & Lookbook",
+      "desc": "Các bộ ảnh E-commerce túi xách da, giày dép MOSKAS, lookbook áo dài, streetwear nam, nón cói mùa hè và sản phẩm F&B được chụp tại studio với kiểm soát ánh sáng tách khối và bàn giao chuẩn 2000×2000 px.",
+      "specPillHtml": "Chuẩn ảnh <strong>2000×2000</strong>"
+    },
+    "retouch": {
+      "navLabel": "Retouch",
+      "kicker": "projects / retouch",
+      "title": "Retouch & Hậu kỳ Màu sắc",
+      "desc": "Xử lý chất liệu vải thời trang, nắn phom sản phẩm, tách nền trắng chuẩn sRGB và đồng bộ màu sắc sát thực tế cho các thương hiệu thời trang & bao bì.",
+      "specPillHtml": "Chuẩn <strong>2000×2000</strong> sRGB"
+    },
+    "video-live": {
+      "navLabel": "Video & Live",
+      "kicker": "projects / video-live",
+      "title": "Video Ngắn 9:16 & Livestream OBS",
+      "desc": "Quay dựng video ngắn tỉ lệ dọc 9:16 cho TikTok/Reels và thiết lập hệ thống livestream OBS Studio đa góc máy, ánh sáng và âm thanh ổn định.",
+      "specPillHtml": "Khung hình <strong>9:16</strong> &amp; <strong>OBS Studio</strong>"
+    },
+    "thiet-ke": {
+      "navLabel": "Thiết kế",
+      "kicker": "projects / thiet-ke",
+      "title": "Thiết kế Banner & Key Visual",
+      "desc": "Bộ ấn phẩm thông số sản phẩm & hình ảnh truyền thông cho sàn thương mại điện tử (Shopee, Lazada, TikTok Shop) đồng bộ với ảnh chụp gốc.",
+      "specPillHtml": "Chuẩn <strong>2000×2000</strong> &amp; Banner TMĐT"
+    }
+  },
+  "skills": {
+    "tools": [
+      "Adobe Photoshop",
+      "Adobe Lightroom Classic",
+      "Capture One",
+      "Premiere Pro",
+      "CapCut Pro",
+      "OBS Studio",
+      "Adobe Illustrator",
+      "Studio Lighting Setup"
+    ],
+    "categories": [
+      {
+        "icon": "camera",
+        "folderSlug": "nhiep-anh",
+        "title": "Nhiếp ảnh sản phẩm",
+        "description": "Chụp túi xách da, phụ kiện thời trang, giày dép, F&B và lookbook với ánh sáng tách khối sắc nét, chuẩn kích thước 2000×2000 cho sàn TMĐT."
+      },
+      {
+        "icon": "sparkle",
+        "folderSlug": "retouch",
+        "title": "Retouch & Hậu kỳ",
+        "description": "Chỉnh sửa bề mặt da sản phẩm, xử lý chất liệu vải thời trang, làm sạch chi tiết và cân chỉnh màu sắc đồng nhất giữa các kênh bán hàng."
+      },
+      {
+        "icon": "video",
+        "folderSlug": "video-live",
+        "title": "Quay dựng Video",
+        "description": "Sản xuất video ngắn dọc tỉ lệ 9:16 cho TikTok, Reels và Shorts: quay cận chất liệu sản phẩm, dựng nhịp nhanh, giữ chân người xem."
+      },
+      {
+        "icon": "monitor",
+        "folderSlug": "thiet-ke",
+        "title": "Thiết kế & Livestream",
+        "description": "Thiết kế ảnh thông số, banner chiến dịch Shopee/Lazada và setup phòng livestream OBS Studio: bố trí đèn, micro, scene chuyển cảnh chuyên nghiệp."
+      }
+    ]
+  },
+  "timeline": [
+    {
+      "id": "exp-1",
+      "period": "2020 — 2026",
+      "role": "Photographer & Visual Content Creator",
+      "company": "Lata Việt Nam",
+      "type": "In-house • Toàn thời gian",
+      "summary": "Đảm nhiệm xuyên suốt hình ảnh thương mại từ chụp sản phẩm túi xách/ví da, lookbook theo mùa đến thiết kế banner sàn TMĐT và kỹ thuật livestream.",
+      "highlights": [
+        "Chụp & hậu kỳ hàng trăm bộ ảnh sản phẩm túi xách da, balo, ví da chuẩn kích thước 2000×2000px sắc nét cho Website & TMĐT.",
+        "Xử lý retouch bề mặt chất liệu da và khóa kim loại, giữ đúng màu sắc thực tế cho từng phân loại SKU.",
+        "Quay dựng video ngắn 9:16 (TikTok / Reels) và trực tiếp setup góc máy, ánh sáng, âm thanh, scene OBS Studio cho các phiên Mega Live.",
+        "Thiết kế hệ thống Key Visual, khung sản phẩm và banner chiến dịch Mega Sale trên Shopee, Lazada, TikTok Shop."
+      ]
+    },
+    {
+      "id": "exp-2",
+      "period": "2020 — 2026",
+      "role": "Freelance Photographer, Retoucher & OBS Consultant",
+      "company": "Các thương hiệu Thời trang, Beauty, F&B & Sự kiện",
+      "type": "Freelance • Dự án độc lập",
+      "summary": "Đồng hành cùng các thương hiệu thời trang, giày dép, mỹ phẩm và F&B trong các gói sản xuất hình ảnh thương mại linh hoạt, đúng cam kết tiến độ.",
+      "highlights": [
+        "Thực hiện các bộ ảnh Lookbook studio & ngoại cảnh, giày dép E-commerce (MOSKAS), sơ mi/sweatshirt (BBRAND, CITY CYCLE) và F&B bao bì.",
+        "Ghi hình phóng sự sự kiện ra mắt BST, khai trương cửa hàng, bàn giao ảnh nhanh trong ngày.",
+        "Tư vấn thiết bị và lắp đặt trọn gói phòng livestream OBS Studio đa góc máy cho chủ shop và local brand."
+      ]
+    }
+  ],
+  "workflow": [
+    {
+      "step": "01",
+      "title": "Brief & Ý tưởng Ánh sáng",
+      "description": "Thống nhất mục tiêu thương mại, moodboard, danh mục sản phẩm (SKU) và tiêu chuẩn đầu ra cho từng sàn."
+    },
+    {
+      "step": "02",
+      "title": "Setup Studio / OBS",
+      "description": "Bố trí sơ đồ đèn tách khối chất liệu hoặc cấu hình đa góc máy, micro thu âm và scene trên OBS Studio."
+    },
+    {
+      "step": "03",
+      "title": "Chụp & Quay 9:16",
+      "description": "Bấm máy kiểm soát trực tiếp trên màn hình lớn, quay cận cảnh chi tiết bề mặt da, phom dáng và tính năng."
+    },
+    {
+      "step": "04",
+      "title": "Retouch, Dựng & Bàn giao",
+      "description": "Hậu kỳ chuẩn màu thực tế, dựng nhịp nhanh thu hút và xuất file sắc nét chuẩn 2000×2000px & 9:16 MP4."
+    }
+  ],
+  "aiApplications": {
+    "kicker": "Ứng dụng AI vào công việc",
+    "title": "Kết hợp tư duy nhiếp ảnh thực chiến & sức mạnh AI",
+    "desc": "Không thay thế chất lượng bấm máy thật, tôi ứng dụng AI đúng khâu để tăng tốc gấp nhiều lần từ lên concept, retouch hậu kỳ, dựng video 9:16 đến thiết kế banner sàn TMĐT.",
+    "tools": [
+      "Photoshop Generative Fill",
+      "Lightroom AI Denoise & Masking",
+      "Gemini / ChatGPT",
+      "CapCut AI Captions & Audio",
+      "Midjourney / Image Gen",
+      "OBS Audio AI Noise Filter"
+    ],
+    "items": [
+      {
+        "tag": "Tiền kỳ & Concept",
+        "title": "Xây dựng Moodboard & Kịch bản bằng AI",
+        "description": "Dùng AI phác thảo nhanh bối cảnh chụp, bảng màu ánh sáng và gợi ý góc quay 9:16 / hook 3 giây đầu trước buổi shoot giúp tiết kiệm thời gian duyệt concept cùng khách hàng.",
+        "impact": "Nhanh hơn ~3× khâu ý tưởng"
+      },
+      {
+        "tag": "Hậu kỳ hình ảnh",
+        "title": "AI Retouch, Khử nhiễu & Mở rộng bối cảnh",
+        "description": "Ứng dụng Generative Fill, AI Denoise và AI Masking (Lightroom / Photoshop) để tách nền vật thể trong suốt, dọn chi tiết thừa, xử lý ảnh thiếu sáng sự kiện mà vẫn giữ nguyên texture thật.",
+        "impact": "Giữ chất liệu chuẩn thực tế"
+      },
+      {
+        "tag": "Video & Livestream",
+        "title": "Tối ưu Video 9:16 & Âm thanh OBS Studio",
+        "description": "Tự động tạo phụ đề động chính xác, cân chỉnh giọng nói sạch và áp dụng bộ lọc khử ồn thời gian thực trên OBS Studio giúp phiên livestream rõ nét, ổn định ngay cả trong môi trường đông người.",
+        "impact": "Tăng tốc dựng video ngắn"
+      },
+      {
+        "tag": "Thiết kế & Vận hành",
+        "title": "Tự động hoá Banner & Portfolio cá nhân",
+        "description": "Phối hợp AI để viết nội dung bán hàng súc tích, đa biến thể banner PC/App/Mall (Shopee, Lazada, TikTok Shop) và xây dựng công cụ quản trị web nén ảnh/video tối ưu tự động.",
+        "impact": "Đồng bộ nhanh đa kích thước"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "id": "pkg-1",
+      "name": "Nhiếp ảnh & Retouch 2000px",
+      "subtitle": "Túi xách • Thời trang • Giày dép • F&B",
+      "price": "Theo dự án / SKU",
+      "featured": false,
+      "features": [
+        "Setup ánh sáng tách khối chất liệu chuyên sâu",
+        "Retouch sạch bề mặt sản phẩm & kết cấu vải/da tự nhiên",
+        "Chuẩn màu sắc thực tế đồng nhất giữa các SKU",
+        "Bàn giao ảnh độ phân giải cao 2000×2000px chuẩn TMĐT"
+      ],
+      "ctaText": "Báo giá chụp & retouch"
+    },
+    {
+      "id": "pkg-2",
+      "name": "Trọn gói Visual Chiến dịch",
+      "subtitle": "Ảnh sản phẩm + Video 9:16 + Banner TMĐT",
+      "price": "Đề xuất tối ưu",
+      "featured": true,
+      "features": [
+        "Bộ ảnh E-commerce & Lookbook chủ đạo chiến dịch",
+        "Chuỗi Video ngắn dọc 9:16 cho TikTok, Reels, Shorts",
+        "Bộ Banner & Khung sản phẩm Mega Sale Shopee/Lazada",
+        "Đồng bộ 100% nhận diện hình ảnh tăng tỷ lệ chuyển đổi"
+      ],
+      "ctaText": "Tư vấn gói chiến dịch"
+    },
+    {
+      "id": "pkg-3",
+      "name": "Setup Livestream OBS Studio",
+      "subtitle": "Phòng Live chuyên nghiệp đa góc máy",
+      "price": "Setup trọn gói",
+      "featured": false,
+      "features": [
+        "Tư vấn & bố trí đèn Key/Fill/Rim tôn da, chuẩn màu đồ",
+        "Cấu hình âm thanh micro sạch, chống ồn & giật lag",
+        "Thiết kế Scene chuyển cảnh, khung giá & overlay OBS",
+        "Hướng dẫn vận hành thực chiến chỉ sau 1 buổi bàn giao"
+      ],
+      "ctaText": "Tư vấn setup phòng Live"
+    }
+  ],
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Túi xách da Lata Việt Nam",
+      "category": "nhiep-anh",
+      "client": "Lata Việt Nam · E-commerce",
+      "year": "2026",
+      "image": "images/project_ecommerce.jpg?v=02946",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/lata_bag_front.jpg",
+        "images/project_banner.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Đèn Softbox tách khối vân da",
+      "description": "Chụp sản phẩm túi xách da trong studio với ánh sáng mềm tách khối đường chần chỉ, giữ màu hồng phấn trung thực và tối ưu độ nét cho gian hàng TMĐT."
+    },
+    {
+      "id": "proj-2",
+      "title": "Lookbook Áo dài & Túi xách",
+      "category": "nhiep-anh",
+      "client": "Lata Việt Nam · Editorial",
+      "year": "2025",
+      "image": "images/project_lookbook.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/lookbook_aodai_2.jpg",
+        "images/lookbook_aodai_3.jpg",
+        "images/lookbook_aodai_4.jpg",
+        "images/lookbook_aodai_5.jpg",
+        "images/lookbook_aodai_6.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "Album 6 ảnh · Ánh sáng ấm Editorial",
+      "description": "Bộ ảnh lookbook khai thác nét dịu dàng của áo dài kết hợp phụ kiện túi xách da trắng/đỏ đô, sử dụng ánh sáng ấm tạo chiều sâu sang trọng."
+    },
+    {
+      "id": "proj-3",
+      "title": "Chụp Sản phẩm Giày dép MOSKAS",
+      "category": "nhiep-anh",
+      "client": "MOSKAS · E-commerce",
+      "year": "2025",
+      "image": "images/project_shoes.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/shoes_2.jpg",
+        "images/shoes_3.jpg",
+        "images/shoes_4.jpg",
+        "images/shoes_5.jpg",
+        "images/shoes_6.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "1440 × 1440 px · Nền trắng chuẩn sàn TMĐT",
+      "description": "Bộ ảnh packshot giày cao gót và dép quai ngang đầy đủ phối màu (nude, đen, trắng, vàng bò, xanh rêu) với đổ bóng tự nhiên sắc nét."
+    },
+    {
+      "id": "proj-4",
+      "title": "Lookbook Thời trang Nam Streetwear",
+      "category": "nhiep-anh",
+      "client": "Freelance · Fashion",
+      "year": "2025",
+      "image": "images/project_lookbook_men.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/lookbook_men_2.jpg",
+        "images/lookbook_men_3.jpg",
+        "images/lookbook_men_4.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "1334 × 2000 px · Ngoại cảnh Streetwear",
+      "description": "Bộ ảnh lookbook nam phong cách tối giản năng động với bối cảnh kiến trúc tông tối, tôn phom áo khoác bomber và quần kaki."
+    },
+    {
+      "id": "proj-5",
+      "title": "Lookbook Nón cói & Thời trang Hè",
+      "category": "nhiep-anh",
+      "client": "Freelance · Editorial",
+      "year": "2025",
+      "image": "images/project_lookbook_hat.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/lookbook_hat_2.jpg",
+        "images/lookbook_hat_3.jpg",
+        "images/lookbook_hat_4.jpg",
+        "images/lookbook_hat_5.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "1334 × 2000 px · Studio Natural Light",
+      "description": "Concept chụp nón cói thủ công họa tiết nổi bật trên nền studio sáng ấm, tập trung làm rõ chi tiết dệt và thần thái tự nhiên của người mẫu."
+    },
+    {
+      "id": "proj-6",
+      "title": "F&B Eco & Bao bì Đồ uống",
+      "category": "nhiep-anh",
+      "client": "Freelance · F&B & Packaging",
+      "year": "2025",
+      "image": "images/project_fnb.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/fnb_2.jpg",
+        "images/fnb_3.jpg",
+        "images/fnb_4.jpg",
+        "images/fnb_5.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Flatlay & Packaging",
+      "description": "Chụp ảnh sản phẩm ống hút thân thiện môi trường phối lá chuối và bộ ảnh ly giấy/ly nhựa thương hiệu chuẩn màu in ấn."
+    },
+    {
+      "id": "proj-7",
+      "title": "Retouch Sweatshirt CITY CYCLE",
+      "category": "retouch",
+      "client": "CITY CYCLE · Apparel",
+      "year": "2025",
+      "image": "images/project_retouch.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/retouch_sweat_2.jpg",
+        "images/retouch_sweat_3.jpg",
+        "images/retouch_sweat_4.jpg",
+        "images/retouch_sweat_5.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Nắn phom & Texture vải",
+      "description": "Chỉnh phom đối xứng, làm sạch bụi vải và giữ nguyên độ sắc nét của bo cổ/gân vải trên cả 3 phối màu đỏ đô, kem và đen."
+    },
+    {
+      "id": "proj-8",
+      "title": "Retouch Áo sơ mi BBRAND",
+      "category": "retouch",
+      "client": "BBRAND · Fashion",
+      "year": "2025",
+      "image": "images/project_retouch_shirt.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/retouch_shirt_2.jpg",
+        "images/retouch_shirt_3.jpg",
+        "images/retouch_shirt_4.jpg",
+        "images/retouch_shirt_5.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Color Match & Macro Detail",
+      "description": "Hậu kỳ phẳng nếp áo tự nhiên, cân màu chuẩn xác giữa 3 phiên bản trắng, đen và xanh navy kèm ảnh cận chi tiết cổ áo/cúc."
+    },
+    {
+      "id": "proj-9",
+      "title": "Tách nền & Retouch Ly nhựa Trong suốt",
+      "category": "retouch",
+      "client": "Packaging Studio",
+      "year": "2025",
+      "image": "images/project_retouch_cup.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/retouch_cup_2.jpg",
+        "images/retouch_cup_3.jpg",
+        "images/retouch_cup_4.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Clear Glass/Plastic Masking",
+      "description": "Kỹ thuật xử lý vật thể trong suốt trên nền trắng tinh khiết, giữ độ trong trẻo của nhựa và logo in sắc nét kèm đổ bóng mềm."
+    },
+    {
+      "id": "proj-10",
+      "title": "Video Ngắn 9:16 — YUUMY YN365 (Unboxing)",
+      "category": "video-live",
+      "client": "YUUMY / Lata Việt Nam · TikTok / Reels",
+      "year": "2026",
+      "image": "images/poster_yn365.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [],
+      "mediaType": "video",
+      "videoSrc": "videos/video_yn365_9x16.mp4?v=2",
+      "videoUrl": "",
+      "spec": "Khung hình: Video dọc 9:16 (720×1280) · MP4 11.0 MB",
+      "description": "Quay dựng video ngắn unboxing tỉ lệ dọc 9:16 tối ưu phát mượt trên TikTok, Facebook Reels và YouTube Shorts."
+    },
+    {
+      "id": "proj-11",
+      "title": "Video Ngắn 9:16 — YN351 (Street Style)",
+      "category": "video-live",
+      "client": "Lata Việt Nam · TikTok / Reels",
+      "year": "2026",
+      "image": "images/poster_yn351.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [],
+      "mediaType": "video",
+      "videoSrc": "videos/video_yn351_9x16.mp4?v=2",
+      "videoUrl": "",
+      "spec": "Khung hình: Video dọc 9:16 (720×1280) · MP4 7.6 MB",
+      "description": "Video ngắn giới thiệu cận cảnh chất liệu và phom dáng sản phẩm ngoài phố, nhịp cắt gọn gàng giữ chân người xem."
+    },
+    {
+      "id": "proj-12",
+      "title": "Video Ngắn 9:16 — YN352 (Editorial)",
+      "category": "video-live",
+      "client": "Lata Việt Nam · TikTok / Reels",
+      "year": "2026",
+      "image": "images/poster_yn352.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [],
+      "mediaType": "video",
+      "videoSrc": "videos/video_yn352_9x16.mp4?v=2",
+      "videoUrl": "",
+      "spec": "Khung hình: Video dọc 9:16 (720×1280) · MP4 8.9 MB",
+      "description": "Sản xuất video dọc 9:16 phục vụ chiến dịch quảng cáo và livestream đa kênh."
+    },
+    {
+      "id": "proj-13",
+      "title": "Infographic Màu sắc & Kích thước — YUUMY YN186",
+      "category": "thiet-ke",
+      "client": "YUUMY / Lata Việt Nam · Shopee / TikTok Shop",
+      "year": "2026",
+      "image": "images/design_layout_9.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/project_banner.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Infographic SKU & Kích thước",
+      "description": "Thiết kế bố cục so sánh trực quan 3 phân loại màu (Đen Ngọc Trai, Trắng Ngọc Trai, Bạc), thông số kích thước 20cm × 15.5cm × 9cm và cam kết chất liệu (da tổng hợp, không bong tróc, không thấm nước)."
+    },
+    {
+      "id": "proj-14",
+      "title": "Infographic Công năng & Chi tiết — YN186",
+      "category": "thiet-ke",
+      "client": "YUUMY Seasand · E-commerce",
+      "year": "2026",
+      "image": "images/design_artboard_1.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/design_artboard_2.jpg",
+        "images/design_artboard_7.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Bộ 3 Artboard Icon & Macro",
+      "description": "Bộ 3 thiết kế chuẩn gian hàng TMĐT: sơ đồ 3 ngăn tiện dụng kèm bộ 6 icon vật dụng, thẻ cận cảnh chi tiết (logo dập chìm, khóa kéo kim loại, dây đeo điều chỉnh, sức chứa lớn) và layout collage 4 góc."
+    },
+    {
+      "id": "proj-15",
+      "title": "Ảnh Bìa & Chính sách Bảo hành TMĐT — YUUMY",
+      "category": "thiet-ke",
+      "client": "YUUMY / Lata Việt Nam · Shopee / Lazada",
+      "year": "2026",
+      "image": "images/design_layout_7.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/design_layout_8.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "2000 × 2000 px · Hero Listing & Trust Badges",
+      "description": "Thiết kế ảnh bìa tăng độ tin cậy với nhận diện thương hiệu YUUMY, huy hiệu Bảo hành 365 ngày — Made in Vietnam cùng thanh cam kết giao hàng nhanh, đổi trả 7 ngày và bảo hành linh hoạt."
+    },
+    {
+      "id": "proj-16",
+      "title": "Banner Chiến dịch Shopee Mall — YUUMY 12.2026",
+      "category": "thiet-ke",
+      "client": "YUUMY · Shopee Mall Campaign",
+      "year": "2026",
+      "image": "images/banner_pc_home.jpg",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [
+        "images/banner_app_home.jpg",
+        "images/banner_mall.jpg"
+      ],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "PC 1200×360 · APP 531×792 · Banner Mall 1200×360",
+      "description": "Bộ 3 banner chiến dịch “Cơn lốc xả kho giá gốc — Giảm đến 50% / Mua 1 tặng 1” tháng 12/2026 đồng bộ cho PC Homebanner, App Mobile và gian hàng Shopee Mall."
+    }
+  ]
+};

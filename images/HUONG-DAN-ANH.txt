@@ -1,0 +1,12 @@
+Bạn có thể kéo-thả ảnh & video 9:16 trực tiếp trong Giao diện Quản trị (chạy Mo-Quan-Tri.bat hoặc mở admin.html), hệ thống sẽ tự động nén chuẩn 2000×2000px và lưu đúng tên file.
+
+Danh sách tên file mặc định đang khai báo trong portfolio-data.js:
+- images/project_ecommerce.jpg   (Túi xách da Lata Việt Nam — 2000×2000)
+- images/project_lookbook.jpg    (Lookbook Thời trang Studio — 2000×2000)
+- images/project_beauty.jpg      (Beauty & Skincare Campaign — 2000×2000)
+- images/project_retouch.jpg     (Retouch Da & Sản phẩm Cao cấp — 2000×2000)
+- images/project_fnb.jpg         (F&B Menu Photography — 2000×2000)
+- images/project_livestream.jpg  (Ảnh bìa Video Ngắn 9:16 & Setup Livestream OBS)
+- images/project_banner.jpg      (Banner & Key Visual Sàn TMĐT — 2000×2000)
+
+File Video ngắn dọc 9:16 (.mp4) khi tải lên từ Quản trị sẽ tự động lưu vào thư mục `videos/`.

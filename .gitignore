@@ -1,0 +1,13 @@
+# Original raw media folder (too large / source backups)
+hinh/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+
+# Local secrets / env
+.env
+.env.*
+*.token
