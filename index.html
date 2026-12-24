@@ -934,6 +934,51 @@
       font-weight: 700;
     }
 
+    .wf-header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      margin-bottom: 18px;
+    }
+
+    .wf-header-label {
+      font-size: 0.86rem;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .wf-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .wf-tab {
+      padding: 9px 16px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      font-size: 0.86rem;
+      font-weight: 600;
+      transition: all var(--ease);
+    }
+
+    .wf-tab:hover {
+      color: var(--text);
+      border-color: var(--border-hover);
+    }
+
+    .wf-tab.is-active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--accent-ink);
+    }
+
     .workflow-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -1832,6 +1877,10 @@
         </div>
 
         <div class="exp-grid" id="expGrid"></div>
+        <div class="wf-header">
+          <span class="wf-header-label">Quy trình tách riêng theo từng mảng</span>
+          <div class="wf-tabs" id="wfTabs" role="tablist" aria-label="Chọn quy trình làm việc"></div>
+        </div>
         <div class="workflow-grid" id="workflowGrid"></div>
       </div>
     </section>
@@ -2243,13 +2292,41 @@
         </article>
       `).join("");
 
-      document.getElementById("workflowGrid").innerHTML = workflow.map(w => `
-        <div class="wf-card">
-          <span class="wf-num">BƯỚC ${esc(w.step)}</span>
-          <h4>${esc(w.title)}</h4>
-          <p>${esc(w.description)}</p>
-        </div>
-      `).join("");
+      const wfTracks = Array.isArray(DATA.workflowTracks) && DATA.workflowTracks.length
+        ? DATA.workflowTracks
+        : [{ id: "default", label: "Quy trình", steps: workflow }];
+      let activeWfId = wfTracks[0].id;
+      const wfTabsEl = document.getElementById("wfTabs");
+      const wfGridEl = document.getElementById("workflowGrid");
+
+      function renderWorkflow() {
+        const current = wfTracks.find(t => t.id === activeWfId) || wfTracks[0];
+        if (wfTabsEl) {
+          wfTabsEl.innerHTML = wfTracks.map(t => `
+            <button
+              type="button"
+              class="wf-tab ${t.id === current.id ? "is-active" : ""}"
+              data-wf-id="${esc(t.id)}"
+              role="tab"
+              aria-selected="${t.id === current.id}"
+            >${esc(t.label)}</button>
+          `).join("");
+          wfTabsEl.querySelectorAll(".wf-tab").forEach(btn => {
+            btn.addEventListener("click", () => {
+              activeWfId = btn.dataset.wfId;
+              renderWorkflow();
+            });
+          });
+        }
+        wfGridEl.innerHTML = (current.steps || []).map(w => `
+          <div class="wf-card">
+            <span class="wf-num">BƯỚC ${esc(w.step)}</span>
+            <h4>${esc(w.title)}</h4>
+            <p>${esc(w.description)}</p>
+          </div>
+        `).join("");
+      }
+      renderWorkflow();
 
       // ========== RENDER AI WORKFLOW ==========
       const aiCfg = DATA.aiApplications || {};

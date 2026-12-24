@@ -153,23 +153,103 @@ window.PORTFOLIO_DATA = {
   "workflow": [
     {
       "step": "01",
-      "title": "Brief & Ý tưởng Ánh sáng",
-      "description": "Thống nhất mục tiêu thương mại, moodboard, danh mục sản phẩm (SKU) và tiêu chuẩn đầu ra cho từng sàn."
+      "title": "Set đèn chụp",
+      "description": "Bố trí sơ đồ đèn studio tách khối bề mặt da, vải và chi tiết sản phẩm theo từng concept ảnh."
     },
     {
       "step": "02",
-      "title": "Setup Studio / OBS",
-      "description": "Bố trí sơ đồ đèn tách khối chất liệu hoặc cấu hình đa góc máy, micro thu âm và scene trên OBS Studio."
+      "title": "Chụp & Kiểm tra",
+      "description": "Bấm máy theo danh sách SKU, kiểm soát trực tiếp độ nét, bố cục và ánh sáng trên màn hình lớn."
     },
     {
       "step": "03",
-      "title": "Chụp & Quay 9:16",
-      "description": "Bấm máy kiểm soát trực tiếp trên màn hình lớn, quay cận cảnh chi tiết bề mặt da, phom dáng và tính năng."
+      "title": "Lightroom & Retouch",
+      "description": "Lọc ảnh, cân màu thực tế trên Lightroom rồi nắn phom, dọn bụi/nếp nhăn và giữ texture tự nhiên bằng Photoshop."
     },
     {
       "step": "04",
-      "title": "Retouch, Dựng & Bàn giao",
-      "description": "Hậu kỳ chuẩn màu thực tế, dựng nhịp nhanh thu hút và xuất file sắc nét chuẩn 2000×2000px & 9:16 MP4."
+      "title": "Xuất file & Bàn giao",
+      "description": "Xuất chuẩn 2000×2000px sRGB cho sàn TMĐT/Website, phân thư mục gọn theo từng mã sản phẩm."
+    }
+  ],
+  "workflowTracks": [
+    {
+      "id": "photo",
+      "label": "📸 Chụp ảnh & Retouch",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Set đèn chụp",
+          "description": "Bố trí sơ đồ đèn studio tách khối bề mặt da, vải và chi tiết sản phẩm theo từng concept ảnh."
+        },
+        {
+          "step": "02",
+          "title": "Chụp & Kiểm tra",
+          "description": "Bấm máy theo danh sách SKU, kiểm soát trực tiếp độ nét, bố cục và ánh sáng trên màn hình lớn."
+        },
+        {
+          "step": "03",
+          "title": "Lightroom & Retouch",
+          "description": "Lọc ảnh, cân màu thực tế trên Lightroom rồi nắn phom, dọn bụi/nếp nhăn và giữ texture tự nhiên bằng Photoshop."
+        },
+        {
+          "step": "04",
+          "title": "Xuất file & Bàn giao",
+          "description": "Xuất chuẩn 2000×2000px sRGB cho sàn TMĐT/Website, phân thư mục gọn theo từng mã sản phẩm."
+        }
+      ]
+    },
+    {
+      "id": "video",
+      "label": "🎬 Quay & Dựng Video 9:16",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Set đèn quay & Góc máy",
+          "description": "Setup đèn liên tục (continuous light) ổn định không flicker, chọn ống kính và tính trước góc máy dọc 9:16."
+        },
+        {
+          "step": "02",
+          "title": "Đi gimbal & Quay chi tiết",
+          "description": "Cân gimbal mượt, quay các cú máy chuyển động, cận chất liệu, công năng sản phẩm và cảnh sử dụng thực tế."
+        },
+        {
+          "step": "03",
+          "title": "Edit video & Màu / Âm thanh",
+          "description": "Cắt dựng nhịp gọn trên Premiere Pro / CapCut, chỉnh màu, thêm phụ đề động, hiệu ứng và cân nhạc nền."
+        },
+        {
+          "step": "04",
+          "title": "Xuất 9:16 & Bàn giao",
+          "description": "Nén tối ưu định dạng MP4 9:16 (dung lượng nhẹ, phát mượt) cho TikTok, Reels và YouTube Shorts."
+        }
+      ]
+    },
+    {
+      "id": "livestream",
+      "label": "📡 Setup Studio Livestream OBS",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Khảo sát & Bố trí phòng Live",
+          "description": "Lên vị trí đứng/ngồi, phông nền, khoảng cách máy quay và sơ đồ đi dây gọn gàng theo diện tích thực tế."
+        },
+        {
+          "step": "02",
+          "title": "Set đèn Key / Fill / Rim",
+          "description": "Cân đèn tôn da người live nhưng vẫn giữ đúng màu thật của quần áo, túi xách và sản phẩm trưng bày."
+        },
+        {
+          "step": "03",
+          "title": "Cấu hình OBS & Âm thanh",
+          "description": "Cài đặt đa góc máy, micro lọc ồn, overlay khung giá và scene chuyển cảnh mượt mà trên OBS Studio."
+        },
+        {
+          "step": "04",
+          "title": "Chạy thử & Bàn giao vận hành",
+          "description": "Test đường truyền, hình/tiếng thực tế và hướng dẫn ekip tự bật/tắt, đổi scene chỉ sau 1 buổi bàn giao."
+        }
+      ]
     }
   ],
   "aiApplications": {
