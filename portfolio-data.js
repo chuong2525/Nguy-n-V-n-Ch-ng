@@ -250,6 +250,32 @@ window.PORTFOLIO_DATA = {
           "description": "Test đường truyền, hình/tiếng thực tế và hướng dẫn ekip tự bật/tắt, đổi scene chỉ sau 1 buổi bàn giao."
         }
       ]
+    },
+    {
+      "id": "design",
+      "label": "🎨 Thiết kế Banner TMĐT",
+      "steps": [
+        {
+          "step": "01",
+          "title": "Nhận Brief & Chọn ảnh SKU",
+          "description": "Thống nhất nội dung chương trình, thông số sản phẩm, ưu đãi chính và các kích thước cần xuất (2000×2000, PC, App, Mall)."
+        },
+        {
+          "step": "02",
+          "title": "Lên bố cục & Key Visual",
+          "description": "Sắp xếp phân cấp thông tin (tiêu đề, giá/ưu đãi, điểm nổi bật), bảng màu theo nhận diện và chừa vùng an toàn cho giao diện sàn."
+        },
+        {
+          "step": "03",
+          "title": "Dàn trang & Đồng bộ kích thước",
+          "description": "Thiết kế trên Photoshop / Illustrator với ảnh sản phẩm đã retouch, gắn icon công năng và triển khai đồng bộ bản PC / App / Mall."
+        },
+        {
+          "step": "04",
+          "title": "Soát lỗi, Xuất file & Bàn giao",
+          "description": "Kiểm tra chính tả, độ rõ chữ trên màn hình điện thoại, xuất JPG/PNG tối ưu dung lượng tải nhanh đúng chuẩn từng sàn TMĐT."
+        }
+      ]
     }
   ],
   "aiApplications": {
