@@ -258,7 +258,7 @@ window.PORTFOLIO_DATA = {
         {
           "step": "01",
           "title": "Nhận Brief & Chọn ảnh SKU",
-          "description": "Thống nhất nội dung chương trình, thông số sản phẩm, ưu đãi chính và các kích thước cần xuất (2000×2000, PC, App, Mall)."
+          "description": "Thống nhất nội dung chương trình, thông số sản phẩm, ưu đãi chính và 3 chuẩn kích thước bàn giao: 2000×2000 (listing), 1200×360 (PC / Mall) và 531×792 (App)."
         },
         {
           "step": "02",
@@ -268,7 +268,7 @@ window.PORTFOLIO_DATA = {
         {
           "step": "03",
           "title": "Dàn trang & Đồng bộ kích thước",
-          "description": "Thiết kế trên Photoshop / Illustrator với ảnh sản phẩm đã retouch, gắn icon công năng và triển khai đồng bộ bản PC / App / Mall."
+          "description": "Thiết kế trên Photoshop / Illustrator với ảnh sản phẩm đã retouch, gắn icon công năng và triển khai đồng bộ 2000×2000, 1200×360 và 531×792."
         },
         {
           "step": "04",
