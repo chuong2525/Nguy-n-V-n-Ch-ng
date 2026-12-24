@@ -519,54 +519,124 @@
     .expertise-folder-link {
       display: inline-flex;
       align-items: center;
-      gap: 6px;
-      font-size: 0.82rem;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 16px;
+      border-radius: var(--radius-sm);
+      background: var(--accent-soft);
+      border: 1px solid var(--accent-border);
+      font-size: 0.88rem;
       font-weight: 600;
       color: var(--accent);
-      margin-top: 4px;
-      transition: gap var(--ease);
+      margin-top: 8px;
+      width: 100%;
+      transition: background-color var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
     }
 
-    .expertise-card:hover .expertise-folder-link {
-      gap: 10px;
+    .expertise-card:hover .expertise-folder-link,
+    .expertise-folder-link:hover {
+      background: var(--accent);
+      color: var(--accent-ink);
+      border-color: var(--accent);
+      transform: translateY(-1px);
     }
 
     .folder-shortcuts {
       display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 10px;
-      margin-bottom: 18px;
-      padding: 12px 16px;
-      border-radius: var(--radius-md);
+      flex-direction: column;
+      gap: 14px;
+      margin-bottom: 24px;
+      padding: 20px 22px;
+      border-radius: var(--radius-lg);
       background: var(--surface);
       border: 1px solid var(--border);
     }
 
     .folder-shortcuts-label {
-      font-size: 0.78rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      margin-right: 4px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .folder-shortcuts-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
     }
 
     .folder-chip {
-      display: inline-flex;
+      display: flex;
       align-items: center;
-      gap: 6px;
-      padding: 6px 13px;
-      border-radius: var(--radius-pill);
+      justify-content: space-between;
+      gap: 10px;
+      padding: 15px 18px;
+      min-height: 54px;
+      border-radius: var(--radius-md);
       background: var(--bg);
-      border: 1px solid var(--border);
-      font-size: 0.8rem;
-      font-weight: 500;
+      border: 1.5px solid var(--border);
+      font-size: 0.94rem;
+      font-weight: 600;
       color: var(--text);
-      transition: border-color var(--ease), color var(--ease);
+      transition: border-color var(--ease), color var(--ease), background-color var(--ease), transform var(--ease);
     }
 
     .folder-chip:hover {
       border-color: var(--accent);
+      background: var(--accent-soft);
       color: var(--accent);
+      transform: translateY(-2px);
+    }
+
+    .folder-chip-arrow {
+      font-size: 1.05rem;
+      opacity: 0.85;
+    }
+
+    .brands-strip {
+      margin-top: 40px;
+      padding-top: 26px;
+      border-top: 1px solid var(--border);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 24px;
+    }
+
+    .brands-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--text-muted);
+    }
+
+    .brands-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 14px;
+    }
+
+    .brand-badge {
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.84rem;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      color: var(--text);
+    }
+
+    @media (max-width: 960px) {
+      .folder-shortcuts-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 520px) {
+      .folder-shortcuts-grid {
+        grid-template-columns: 1fr;
+      }
     }
 
     .tools-strip {
@@ -1694,6 +1764,19 @@
 
         <div class="bento-grid" id="bentoGrid" aria-label="Số liệu nổi bật"></div>
       </div>
+
+      <div class="container">
+        <div class="brands-strip" aria-label="Thương hiệu đã đồng hành">
+          <span class="brands-label">Thương hiệu đã đồng hành:</span>
+          <div class="brands-list">
+            <span class="brand-badge">Lata Việt Nam</span>
+            <span class="brand-badge">YUUMY</span>
+            <span class="brand-badge">MOSKAS</span>
+            <span class="brand-badge">CITY CYCLE</span>
+            <span class="brand-badge">BBRAND</span>
+          </div>
+        </div>
+      </div>
     </section>
 
     <!-- ========== 2. CHUYÊN MÔN CHÍNH ========== -->
@@ -1721,11 +1804,13 @@
         </div>
 
         <div class="folder-shortcuts" aria-label="Mở trang thư mục chuyên mục riêng">
-          <span class="folder-shortcuts-label">📁 Mở trang thư mục riêng:</span>
-          <a href="projects/nhiep-anh/index.html" class="folder-chip">Nhiếp ảnh ↗</a>
-          <a href="projects/retouch/index.html" class="folder-chip">Retouch ↗</a>
-          <a href="projects/video-live/index.html" class="folder-chip">Video &amp; Live ↗</a>
-          <a href="projects/thiet-ke/index.html" class="folder-chip">Thiết kế ↗</a>
+          <span class="folder-shortcuts-label">📁 Mở trang thư mục riêng</span>
+          <div class="folder-shortcuts-grid">
+            <a href="projects/nhiep-anh/index.html" class="folder-chip"><span>Nhiếp ảnh &amp; Retouch</span><span class="folder-chip-arrow">↗</span></a>
+            <a href="projects/video/index.html" class="folder-chip"><span>Video Ngắn 9:16</span><span class="folder-chip-arrow">↗</span></a>
+            <a href="projects/livestream/index.html" class="folder-chip"><span>Livestream OBS</span><span class="folder-chip-arrow">↗</span></a>
+            <a href="projects/thiet-ke/index.html" class="folder-chip"><span>Thiết kế Banner</span><span class="folder-chip-arrow">↗</span></a>
+          </div>
         </div>
 
         <div class="filter-bar">
@@ -1902,15 +1987,16 @@
     (function () {
       const CATEGORY_LABELS = {
         all: "Tất cả",
-        "nhiep-anh": "Nhiếp ảnh",
-        retouch: "Retouch",
-        "video-live": "Video & Live",
+        "nhiep-anh": "Nhiếp ảnh & Retouch",
+        video: "Video 9:16",
+        livestream: "Livestream OBS",
         "thiet-ke": "Thiết kế"
       };
 
       // Normalize legacy category slugs if any
       function normalizeCategory(cat) {
-        if (cat === "photography") return "nhiep-anh";
+        if (cat === "photography" || cat === "retouch") return "nhiep-anh";
+        if (cat === "video-live") return "video";
         if (cat === "design") return "thiet-ke";
         return cat || "nhiep-anh";
       }
@@ -2030,7 +2116,7 @@
       `).join("");
 
       // ========== RENDER EXPERTISE & TOOLS ==========
-      const DEFAULT_FOLDER_SLUGS = ["nhiep-anh", "retouch", "video-live", "thiet-ke"];
+      const DEFAULT_FOLDER_SLUGS = ["nhiep-anh", "video", "livestream", "thiet-ke"];
       document.getElementById("expertiseGrid").innerHTML = (skills.categories || []).map((c, idx) => {
         const fSlug = c.folderSlug || DEFAULT_FOLDER_SLUGS[idx] || "nhiep-anh";
         return `
@@ -2055,7 +2141,7 @@
       // ========== RENDER GALLERY & FILTER ==========
       let activeFilter = "all";
       let visibleProjects = [...projects];
-      const filterKeys = ["all", "nhiep-anh", "retouch", "video-live", "thiet-ke"];
+      const filterKeys = ["all", "nhiep-anh", "video", "livestream", "thiet-ke"];
       const filterPillsEl = document.getElementById("filterPills");
       const galleryGridEl = document.getElementById("galleryGrid");
       const galleryCountEl = document.getElementById("galleryCount");

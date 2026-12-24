@@ -36,7 +36,7 @@ window.PORTFOLIO_DATA = {
       "valueMain": "5000",
       "valueAccent": "+",
       "valueSuffix": "",
-      "sub": "Bộ ảnh E-com, Lookbook, Beauty, F&B"
+      "sub": "Hình ảnh / SKU E-com, Lookbook, F&B"
     },
     {
       "label": "Chuẩn bàn giao",
@@ -55,25 +55,25 @@ window.PORTFOLIO_DATA = {
   ],
   "folders": {
     "nhiep-anh": {
-      "navLabel": "Nhiếp ảnh",
+      "navLabel": "Nhiếp ảnh & Retouch",
       "kicker": "projects / nhiep-anh",
-      "title": "Nhiếp ảnh Sản phẩm & Lookbook",
-      "desc": "Các bộ ảnh E-commerce túi xách da, giày dép MOSKAS, lookbook áo dài, streetwear nam, nón cói mùa hè và sản phẩm F&B được chụp tại studio với kiểm soát ánh sáng tách khối và bàn giao chuẩn 2000×2000 px.",
-      "specPillHtml": "Chuẩn ảnh <strong>2000×2000</strong>"
-    },
-    "retouch": {
-      "navLabel": "Retouch",
-      "kicker": "projects / retouch",
-      "title": "Retouch & Hậu kỳ Màu sắc",
-      "desc": "Xử lý chất liệu vải thời trang, nắn phom sản phẩm, tách nền trắng chuẩn sRGB và đồng bộ màu sắc sát thực tế cho các thương hiệu thời trang & bao bì.",
+      "title": "Nhiếp ảnh & Retouch Sản phẩm",
+      "desc": "Các bộ ảnh E-commerce túi xách da, giày dép MOSKAS, lookbook áo dài, streetwear nam, nón cói, F&B và hậu kỳ retouch chất liệu/màu sắc (toàn bộ ảnh đăng tải đã qua retouch hoàn thiện chuẩn 2000×2000 px sRGB).",
       "specPillHtml": "Chuẩn <strong>2000×2000</strong> sRGB"
     },
-    "video-live": {
-      "navLabel": "Video & Live",
-      "kicker": "projects / video-live",
-      "title": "Video Ngắn 9:16 & Livestream OBS",
-      "desc": "Quay dựng video ngắn tỉ lệ dọc 9:16 cho TikTok/Reels và thiết lập hệ thống livestream OBS Studio đa góc máy, ánh sáng và âm thanh ổn định.",
-      "specPillHtml": "Khung hình <strong>9:16</strong> &amp; <strong>OBS Studio</strong>"
+    "video": {
+      "navLabel": "Video 9:16",
+      "kicker": "projects / video",
+      "title": "Quay dựng Video Ngắn 9:16",
+      "desc": "Sản xuất video ngắn tỉ lệ dọc 9:16 cho TikTok, Facebook Reels và YouTube Shorts: quay cận chất liệu, dựng nhịp nhanh giữ chân người xem.",
+      "specPillHtml": "Khung hình <strong>9:16 MP4</strong>"
+    },
+    "livestream": {
+      "navLabel": "Livestream OBS",
+      "kicker": "projects / livestream",
+      "title": "Setup Livestream OBS Studio",
+      "desc": "Tư vấn thiết bị, bố trí đèn Key/Fill/Rim tôn da và chuẩn màu sản phẩm, cấu hình micro chống ồn và thiết kế scene chuyển cảnh trên OBS Studio đa góc máy.",
+      "specPillHtml": "Hệ thống <strong>OBS Studio</strong>"
     },
     "thiet-ke": {
       "navLabel": "Thiết kế",
@@ -98,26 +98,26 @@ window.PORTFOLIO_DATA = {
       {
         "icon": "camera",
         "folderSlug": "nhiep-anh",
-        "title": "Nhiếp ảnh sản phẩm",
-        "description": "Chụp túi xách da, phụ kiện thời trang, giày dép, F&B và lookbook với ánh sáng tách khối sắc nét, chuẩn kích thước 2000×2000 cho sàn TMĐT."
-      },
-      {
-        "icon": "sparkle",
-        "folderSlug": "retouch",
-        "title": "Retouch & Hậu kỳ",
-        "description": "Chỉnh sửa bề mặt da sản phẩm, xử lý chất liệu vải thời trang, làm sạch chi tiết và cân chỉnh màu sắc đồng nhất giữa các kênh bán hàng."
+        "title": "Nhiếp ảnh & Retouch",
+        "description": "Chụp sản phẩm túi xách da, giày dép, thời trang, F&B & lookbook — trọn gói hậu kỳ retouch chất liệu, nắn phom và cân màu chuẩn 2000×2000 sRGB."
       },
       {
         "icon": "video",
-        "folderSlug": "video-live",
-        "title": "Quay dựng Video",
+        "folderSlug": "video",
+        "title": "Quay dựng Video 9:16",
         "description": "Sản xuất video ngắn dọc tỉ lệ 9:16 cho TikTok, Reels và Shorts: quay cận chất liệu sản phẩm, dựng nhịp nhanh, giữ chân người xem."
       },
       {
         "icon": "monitor",
+        "folderSlug": "livestream",
+        "title": "Setup Livestream OBS",
+        "description": "Thiết lập phòng livestream OBS Studio chuyên nghiệp: bố trí đèn Key/Fill/Rim chuẩn màu, micro khử ồn, đa góc máy và scene chuyển cảnh."
+      },
+      {
+        "icon": "sparkle",
         "folderSlug": "thiet-ke",
-        "title": "Thiết kế & Livestream",
-        "description": "Thiết kế ảnh thông số, banner chiến dịch Shopee/Lazada và setup phòng livestream OBS Studio: bố trí đèn, micro, scene chuyển cảnh chuyên nghiệp."
+        "title": "Thiết kế Banner TMĐT",
+        "description": "Thiết kế infographic thông số, ảnh bìa sản phẩm và banner chiến dịch Mega Sale đồng bộ cho Shopee, Lazada, TikTok Shop."
       }
     ]
   },
@@ -384,7 +384,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "proj-7",
       "title": "Retouch Sweatshirt CITY CYCLE",
-      "category": "retouch",
+      "category": "nhiep-anh",
       "client": "CITY CYCLE · Apparel",
       "year": "2025",
       "image": "images/project_retouch.jpg",
@@ -405,7 +405,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "proj-8",
       "title": "Retouch Áo sơ mi BBRAND",
-      "category": "retouch",
+      "category": "nhiep-anh",
       "client": "BBRAND · Fashion",
       "year": "2025",
       "image": "images/project_retouch_shirt.jpg",
@@ -426,7 +426,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "proj-9",
       "title": "Tách nền & Retouch Ly nhựa Trong suốt",
-      "category": "retouch",
+      "category": "nhiep-anh",
       "client": "Packaging Studio",
       "year": "2025",
       "image": "images/project_retouch_cup.jpg",
@@ -446,7 +446,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "proj-10",
       "title": "Video Ngắn 9:16 — YUUMY YN365 (Unboxing)",
-      "category": "video-live",
+      "category": "video",
       "client": "YUUMY / Lata Việt Nam · TikTok / Reels",
       "year": "2026",
       "image": "images/poster_yn365.jpg",
@@ -462,7 +462,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "proj-11",
       "title": "Video Ngắn 9:16 — YN351 (Street Style)",
-      "category": "video-live",
+      "category": "video",
       "client": "Lata Việt Nam · TikTok / Reels",
       "year": "2026",
       "image": "images/poster_yn351.jpg",
@@ -478,7 +478,7 @@ window.PORTFOLIO_DATA = {
     {
       "id": "proj-12",
       "title": "Video Ngắn 9:16 — YN352 (Editorial)",
-      "category": "video-live",
+      "category": "video",
       "client": "Lata Việt Nam · TikTok / Reels",
       "year": "2026",
       "image": "images/poster_yn352.jpg",
@@ -564,6 +564,22 @@ window.PORTFOLIO_DATA = {
       "videoUrl": "",
       "spec": "PC 1200×360 · APP 531×792 · Banner Mall 1200×360",
       "description": "Bộ 3 banner chiến dịch “Cơn lốc xả kho giá gốc — Giảm đến 50% / Mua 1 tặng 1” tháng 12/2026 đồng bộ cho PC Homebanner, App Mobile và gian hàng Shopee Mall."
+    },
+    {
+      "id": "proj-17",
+      "title": "Setup Phòng Livestream OBS Studio Đa Góc Máy",
+      "category": "livestream",
+      "client": "Lata Việt Nam & Tư vấn Local Brand",
+      "year": "2026",
+      "image": "",
+      "fallbackImage": "",
+      "beforeImage": "",
+      "gallery": [],
+      "mediaType": "image",
+      "videoSrc": "",
+      "videoUrl": "",
+      "spec": "OBS Studio · Key/Fill/Rim Light · Audio AI Filter",
+      "description": "Thiết kế hệ thống livestream ổn định cho các phiên Mega Live: bố trí ánh sáng tôn da giữ đúng màu sản phẩm, micro lọc ồn AI, overlay khung giá và chuyển cảnh mượt mà giữa góc rộng & góc cận chất liệu."
     }
   ]
 };
