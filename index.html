@@ -519,26 +519,17 @@
     .expertise-folder-link {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 11px 16px;
-      border-radius: var(--radius-sm);
-      background: var(--accent-soft);
-      border: 1px solid var(--accent-border);
-      font-size: 0.88rem;
+      gap: 6px;
+      font-size: 0.84rem;
       font-weight: 600;
       color: var(--accent);
-      margin-top: 8px;
-      width: 100%;
-      transition: background-color var(--ease), color var(--ease), border-color var(--ease), transform var(--ease);
+      margin-top: 6px;
+      transition: gap var(--ease);
     }
 
     .expertise-card:hover .expertise-folder-link,
     .expertise-folder-link:hover {
-      background: var(--accent);
-      color: var(--accent-ink);
-      border-color: var(--accent);
-      transform: translateY(-1px);
+      gap: 10px;
     }
 
     .folder-shortcuts {
@@ -1904,9 +1895,9 @@
     <section id="services" class="services-section">
       <div class="container">
         <div class="section-head">
-          <span class="section-kicker">Hạng mục hợp tác</span>
-          <h2 class="section-title">Các gói dịch vụ trọng tâm</h2>
-          <p class="section-desc">Đáp ứng linh hoạt từ chụp lẻ theo SKU, chiến dịch tổng thể đến lắp đặt phòng Livestream OBS Studio.</p>
+          <span class="section-kicker">Hạng mục đảm nhiệm &amp; Hợp tác</span>
+          <h2 class="section-title">Các vai trò &amp; hạng mục công việc trọng tâm</h2>
+          <p class="section-desc">Sẵn sàng đồng hành toàn thời gian (in-house) hoặc triển khai linh hoạt theo từng dự án / chiến dịch thương mại.</p>
         </div>
 
         <div class="packages-grid" id="packagesGrid"></div>
@@ -2031,7 +2022,7 @@
 
   <div class="toast" id="toast" role="status" aria-live="polite"></div>
 
-  <script src="portfolio-data.js"></script>
+  <script src="portfolio-data.js?v=2"></script>
   <script>
     (function () {
       const CATEGORY_LABELS = {
@@ -2168,12 +2159,14 @@
       const DEFAULT_FOLDER_SLUGS = ["nhiep-anh", "video", "livestream", "thiet-ke"];
       document.getElementById("expertiseGrid").innerHTML = (skills.categories || []).map((c, idx) => {
         const fSlug = c.folderSlug || DEFAULT_FOLDER_SLUGS[idx] || "nhiep-anh";
+        const count = projects.filter(p => normalizeCategory(p.category) === fSlug).length;
+        const countText = count ? `Xem ${count} dự án →` : "Xem thư mục →";
         return `
           <article class="expertise-card">
             <div class="expertise-icon" aria-hidden="true">${ICONS[c.icon] || ICONS.camera}</div>
             <h3>${esc(c.title)}</h3>
             <p>${esc(c.description)}</p>
-            <a href="projects/${esc(fSlug)}/index.html" class="expertise-folder-link">Xem thư mục dự án →</a>
+            <a href="projects/${esc(fSlug)}/index.html" class="expertise-folder-link">${esc(countText)}</a>
           </article>
         `;
       }).join("");
