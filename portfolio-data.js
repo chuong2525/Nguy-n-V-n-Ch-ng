@@ -174,8 +174,8 @@ window.PORTFOLIO_DATA = {
   ],
   "aiApplications": {
     "kicker": "Ứng dụng AI & Vibe Code",
-    "title": "Kết hợp tư duy nhiếp ảnh thực chiến, AI & Vibe Coding",
-    "desc": "Không thay thế chất lượng bấm máy thật, tôi ứng dụng AI và Vibe Coding đúng khâu để tăng tốc từ lên concept, retouch hậu kỳ, dựng video 9:16, thiết kế banner đến tự xây dựng web & công cụ hỗ trợ công việc.",
+    "title": "Ảnh chụp thật là gốc, AI giúp làm nhanh và gọn hơn",
+    "desc": "Ánh sáng studio và ảnh chụp thực tế vẫn là nền tảng. Tôi dùng AI và Vibe Coding ở các khâu phụ trợ để bớt thao tác lặp lại, rút ngắn thời gian xử lý và chủ động hơn trong từng dự án.",
     "tools": [
       "ChatGPT",
       "Gemini",
@@ -183,45 +183,45 @@ window.PORTFOLIO_DATA = {
       "Photoshop Generative Fill",
       "Lightroom AI Denoise & Masking",
       "CapCut AI Captions & Audio",
-      "Midjourney / Image Gen",
-      "OBS Audio AI Noise Filter"
+      "OBS Noise Suppression",
+      "Midjourney / Image Gen"
     ],
     "items": [
       {
         "tag": "Tiền kỳ & Concept",
-        "title": "Xây dựng Moodboard & Kịch bản bằng AI",
-        "description": "Dùng AI phác thảo nhanh bối cảnh chụp, bảng màu ánh sáng và gợi ý góc quay 9:16 / hook 3 giây đầu trước buổi shoot giúp tiết kiệm thời gian duyệt concept cùng khách hàng.",
-        "impact": "Nhanh hơn ~3× khâu ý tưởng"
+        "title": "Phác thảo Moodboard & Gợi ý góc quay",
+        "description": "Dùng AI dựng nhanh ảnh tham khảo bố cục, tông màu ánh sáng và gợi ý kịch bản ngắn / câu mở đầu cho video 9:16 trước buổi chụp để thống nhất nhanh với team hoặc khách hàng.",
+        "impact": "Chốt concept gọn, ít phải chụp lại"
       },
       {
         "tag": "Hậu kỳ hình ảnh",
-        "title": "AI Retouch, Khử nhiễu & Mở rộng bối cảnh",
-        "description": "Ứng dụng Generative Fill, AI Denoise và AI Masking (Lightroom / Photoshop) để tách nền vật thể trong suốt, dọn chi tiết thừa, xử lý ảnh thiếu sáng sự kiện mà vẫn giữ nguyên texture thật.",
-        "impact": "Giữ chất liệu chuẩn thực tế"
+        "title": "Hỗ trợ Retouch, Khử nhiễu & Mở rộng nền",
+        "description": "Kết hợp thao tác tay truyền thống (Pen Tool, cân màu thực tế) với Lightroom AI Denoise / Masking và Generative Fill để khử nhiễu ảnh thiếu sáng, dọn chi tiết thừa và mở rộng khung nền.",
+        "impact": "Giữ nguyên texture & màu thật của sản phẩm"
       },
       {
         "tag": "Video & Livestream",
-        "title": "Tối ưu Video 9:16 & Âm thanh OBS Studio",
-        "description": "Tự động tạo phụ đề động chính xác, cân chỉnh giọng nói sạch và áp dụng bộ lọc khử ồn thời gian thực trên OBS Studio giúp phiên livestream rõ nét, ổn định ngay cả trong môi trường đông người.",
-        "impact": "Tăng tốc dựng video ngắn"
+        "title": "Phụ đề tự động & Lọc ồn cơ bản",
+        "description": "Dùng CapCut AI tạo phụ đề nhanh cho video dọc 9:16 (rồi rà lại chính tả tiếng Việt), kết hợp bộ lọc khử ồn micro trên OBS Studio để tiếng nói gọn và rõ hơn khi livestream.",
+        "impact": "Rút gọn khâu dựng & âm thanh"
       },
       {
         "tag": "Thiết kế TMĐT",
-        "title": "Đồng bộ Banner PC / App / Mall bằng AI",
-        "description": "Phối hợp AI hỗ trợ bố cục, chọn bảng màu và tạo nhanh các biến thể banner chiến dịch Shopee, Lazada, TikTok Shop đồng bộ từ bộ ảnh sản phẩm gốc.",
-        "impact": "Đồng bộ nhanh đa kích thước"
+        "title": "Mở rộng nền & Lên ý tưởng Banner",
+        "description": "Dùng AI hỗ trợ tạo/mở rộng nền bối cảnh và gợi ý bố cục, sau đó dàn trang, gắn sản phẩm thật và chữ tiếng Việt bằng Photoshop/Illustrator cho đúng chuẩn PC, App và Shopee Mall.",
+        "impact": "Giữ chữ sắc nét, đúng nhận diện SKU"
       },
       {
         "tag": "Vibe Code & Web",
-        "title": "Tự xây dựng Website & Tool nội bộ bằng Vibe Code",
-        "description": "Sử dụng Vibe Coding (ChatGPT, Gemini, AI IDE) để trực tiếp dựng trang portfolio trên GitHub Pages, công cụ kéo thả ảnh/video quản trị riêng và script tự động nén ảnh/video hàng loạt.",
-        "impact": "Tự chủ công cụ không tốn phí"
+        "title": "Tự dựng Website & Tool hỗ trợ bằng Vibe Code",
+        "description": "Dùng ChatGPT, Gemini và công cụ AI lập trình để tự làm trang portfolio này trên GitHub Pages, trang quản trị kéo thả ảnh/video trên máy và script nén ảnh/video hàng loạt.",
+        "impact": "Tự chủ công cụ, không phụ thuộc code thủ công"
       },
       {
         "tag": "Nội dung & Vận hành",
-        "title": "ChatGPT, Gemini & Tự động hoá quy trình",
-        "description": "Ứng dụng trợ lý AI viết tiêu đề bán hàng, mô tả SKU chuẩn SEO sàn TMĐT, checklist buổi shoot, kịch bản livestream và quản lý tiến độ bàn giao gọn nhẹ.",
-        "impact": "Tiết kiệm giờ làm thủ công"
+        "title": "ChatGPT, Gemini trong công việc hằng ngày",
+        "description": "Soạn nhanh checklist buổi chụp, sườn kịch bản livestream, gợi ý tiêu đề/mô tả sản phẩm cơ bản và ghi chú quy trình làm việc rõ ràng hơn trước khi bàn giao.",
+        "impact": "Giảm việc lặp lại, hạn chế sót đầu việc"
       }
     ]
   },
