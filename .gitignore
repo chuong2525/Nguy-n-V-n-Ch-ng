@@ -1,6 +1,11 @@
 # Original raw media folder (too large / source backups)
 hinh/
 
+# Local-only CMS & server tools (keep on computer, do not publish to GitHub Pages)
+admin.html
+Mo-Quan-Tri.bat
+server-local.js
+
 # OS & editor files
 .DS_Store
 Thumbs.db
