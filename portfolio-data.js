@@ -173,13 +173,15 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "aiApplications": {
-    "kicker": "Ứng dụng AI vào công việc",
-    "title": "Kết hợp tư duy nhiếp ảnh thực chiến & sức mạnh AI",
-    "desc": "Không thay thế chất lượng bấm máy thật, tôi ứng dụng AI đúng khâu để tăng tốc gấp nhiều lần từ lên concept, retouch hậu kỳ, dựng video 9:16 đến thiết kế banner sàn TMĐT.",
+    "kicker": "Ứng dụng AI & Vibe Code",
+    "title": "Kết hợp tư duy nhiếp ảnh thực chiến, AI & Vibe Coding",
+    "desc": "Không thay thế chất lượng bấm máy thật, tôi ứng dụng AI và Vibe Coding đúng khâu để tăng tốc từ lên concept, retouch hậu kỳ, dựng video 9:16, thiết kế banner đến tự xây dựng web & công cụ hỗ trợ công việc.",
     "tools": [
+      "ChatGPT",
+      "Gemini",
+      "Vibe Coding (AI IDE)",
       "Photoshop Generative Fill",
       "Lightroom AI Denoise & Masking",
-      "Gemini / ChatGPT",
       "CapCut AI Captions & Audio",
       "Midjourney / Image Gen",
       "OBS Audio AI Noise Filter"
@@ -204,10 +206,22 @@ window.PORTFOLIO_DATA = {
         "impact": "Tăng tốc dựng video ngắn"
       },
       {
-        "tag": "Thiết kế & Vận hành",
-        "title": "Tự động hoá Banner & Portfolio cá nhân",
-        "description": "Phối hợp AI để viết nội dung bán hàng súc tích, đa biến thể banner PC/App/Mall (Shopee, Lazada, TikTok Shop) và xây dựng công cụ quản trị web nén ảnh/video tối ưu tự động.",
+        "tag": "Thiết kế TMĐT",
+        "title": "Đồng bộ Banner PC / App / Mall bằng AI",
+        "description": "Phối hợp AI hỗ trợ bố cục, chọn bảng màu và tạo nhanh các biến thể banner chiến dịch Shopee, Lazada, TikTok Shop đồng bộ từ bộ ảnh sản phẩm gốc.",
         "impact": "Đồng bộ nhanh đa kích thước"
+      },
+      {
+        "tag": "Vibe Code & Web",
+        "title": "Tự xây dựng Website & Tool nội bộ bằng Vibe Code",
+        "description": "Sử dụng Vibe Coding (ChatGPT, Gemini, AI IDE) để trực tiếp dựng trang portfolio trên GitHub Pages, công cụ kéo thả ảnh/video quản trị riêng và script tự động nén ảnh/video hàng loạt.",
+        "impact": "Tự chủ công cụ không tốn phí"
+      },
+      {
+        "tag": "Nội dung & Vận hành",
+        "title": "ChatGPT, Gemini & Tự động hoá quy trình",
+        "description": "Ứng dụng trợ lý AI viết tiêu đề bán hàng, mô tả SKU chuẩn SEO sàn TMĐT, checklist buổi shoot, kịch bản livestream và quản lý tiến độ bàn giao gọn nhẹ.",
+        "impact": "Tiết kiệm giờ làm thủ công"
       }
     ]
   },
