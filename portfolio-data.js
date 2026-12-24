@@ -1,10 +1,10 @@
 // ============================================================================
 // DỮ LIỆU PORTFOLIO — NGUYỄN VĂN CHƯƠNG (Xuất tự động từ Giao diện Quản trị)
-// Cập nhật: 2026-12-24T03:18:56.620Z
+// Cập nhật: 2026-12-24T04:02:55.329Z
 // ============================================================================
 
 window.PORTFOLIO_DATA = {
-  "updatedAt": "2026-12-24T03:18:56.620Z",
+  "updatedAt": "2026-12-24T04:02:55.329Z",
   "profile": {
     "defaultTheme": "warm-light",
     "logoText": "CHƯƠNG NGUYỄN",
